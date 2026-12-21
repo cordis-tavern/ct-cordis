@@ -1,0 +1,55 @@
+{
+  "name": "@cordis-tavern/cordis",
+  "description": "Meta-Framework for Modern JavaScript Applications",
+  "version": "4.2.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cordis-tavern/ct-cordis.git"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "bin.js",
+    "src",
+    "ORIGIN.md",
+    "LICENSE.deepseek",
+    "VENDOR.md"
+  ],
+  "author": "Shigma <shigma10826@gmail.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "@cordis-tavern/cordis-plugin-include": "1.2.1",
+    "@cordis-tavern/cordis-plugin-loader": "1.2.1"
+  },
+  "peerDependenciesMeta": {
+    "@cordis-tavern/cordis-plugin-include": {
+      "optional": true
+    },
+    "@cordis-tavern/cordis-plugin-loader": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@cordis-tavern/standard-schema": "1.1.0",
+    "@cordis-tavern/cosmokit": "1.10.1"
+  },
+  "bin": {
+    "cordis": "bin.js"
+  }
+}
