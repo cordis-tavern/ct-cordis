@@ -1,9 +1,9 @@
-import type { Awaitable, Dict } from '@cordis-tavern/cosmokit';
+import type { Awaitable, Dict } from '@cordis-tavern/ct-cosmokit';
 import { Context } from './context.ts';
 import type { Plugin } from './registry.ts';
 import { DisposableList } from './utils.ts';
 import type { Impl } from './reflect.ts';
-import type { StandardSchemaV1 } from '@cordis-tavern/standard-schema';
+import type { StandardSchemaV1 } from '@cordis-tavern/ct-standard-schema';
 declare module './context.ts' {
     interface Context extends Pick<Fiber, 'effect'> {
         /** The fiber (plugin runtime instance) that owns this context. */

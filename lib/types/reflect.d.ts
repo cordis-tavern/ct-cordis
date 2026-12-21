@@ -1,4 +1,4 @@
-import type { Dict } from '@cordis-tavern/cosmokit';
+import type { Dict } from '@cordis-tavern/ct-cosmokit';
 import { Context } from './context.ts';
 import { Fiber } from './fiber.ts';
 declare module './context.ts' {

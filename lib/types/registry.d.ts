@@ -1,5 +1,5 @@
-import type { Dict } from '@cordis-tavern/cosmokit';
-import type { StandardSchemaV1 } from '@cordis-tavern/standard-schema';
+import type { Dict } from '@cordis-tavern/ct-cosmokit';
+import type { StandardSchemaV1 } from '@cordis-tavern/ct-standard-schema';
 import { Context } from './context.ts';
 import { Fiber } from './fiber.ts';
 import { DisposableList, symbols } from './utils.ts';

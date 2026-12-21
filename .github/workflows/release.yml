@@ -2,7 +2,7 @@ name: Component
 on:
   push:
     branches: [main]
-    tags: ['v*']
+    tags: ['v*', 'ct-v*']
   pull_request:
   workflow_dispatch:
 permissions:
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: cordis-tavern/cordis-tavern
-          ref: 93b01ed40c1913dbddaa7db6371e26917cdf727b
+          ref: 22b88abc0ac52df243d3e496e994cc389daccf83
           path: .center
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
@@ -37,7 +37,7 @@ jobs:
           pnpm test:browser
   publish:
     needs: verify
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    if: github.event_name == 'push' && github.ref_type == 'tag'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: cordis-tavern/cordis-tavern
-          ref: 93b01ed40c1913dbddaa7db6371e26917cdf727b
+          ref: 22b88abc0ac52df243d3e496e994cc389daccf83
           path: .center
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020

@@ -1,5 +1,5 @@
-import { defineProperty, isNullable } from '@cordis-tavern/cosmokit'
-import type { Dict } from '@cordis-tavern/cosmokit'
+import { defineProperty, isNullable } from '@cordis-tavern/ct-cosmokit'
+import type { Dict } from '@cordis-tavern/ct-cosmokit'
 import { Context } from './context.ts'
 import { getTraceable, symbols, withProps } from './utils.ts'
 import { Fiber, FiberState } from './fiber.ts'

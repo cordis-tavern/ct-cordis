@@ -1,4 +1,4 @@
-import { type Awaitable, type Promisify } from '@cordis-tavern/cosmokit';
+import { type Awaitable, type Promisify } from '@cordis-tavern/ct-cosmokit';
 import { Context } from './context.ts';
 import { Fiber, FiberState } from './fiber.ts';
 /**

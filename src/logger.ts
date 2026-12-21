@@ -1,4 +1,4 @@
-import { defineProperty, hyphenate } from '@cordis-tavern/cosmokit'
+import { defineProperty, hyphenate } from '@cordis-tavern/ct-cosmokit'
 import { Context } from './context.ts'
 import { Fiber } from './fiber.ts'
 import { Service } from './service.ts'

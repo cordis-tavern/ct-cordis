@@ -1,4 +1,4 @@
-import { defineProperty } from '@cordis-tavern/cosmokit'
+import { defineProperty } from '@cordis-tavern/ct-cosmokit'
 import type { Context } from './context.ts'
 import type { Service } from './service.ts'
 
